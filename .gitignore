@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+catboost_info/
+.ipynb_checkpoints/
+hasil_skrining_batch.csv
+.DS_Store
